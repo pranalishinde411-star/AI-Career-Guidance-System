@@ -1,0 +1,52 @@
+[
+    {
+        "job_role":"Web Developer",
+        "required_skills":"HTML, CSS, JavaScript, React, Node.js, Git, REST API",
+        "education":"BTech, BE, BCA, MCA or related degree",
+        "experience":"Fresher to Experienced",
+        "interests":"Web Technologies, Frontend Development, UI Development",
+        "description":"Create and maintain interactive websites and web applications.",
+        "similarity_score":0.1169304811,
+        "match_percentage":11.69
+    },
+    {
+        "job_role":"Data Scientist",
+        "required_skills":"Python, Machine Learning, SQL, Statistics, Pandas, NumPy, Data Visualization",
+        "education":"BTech, BE, BSc, MSc in Computer Science, IT, Mathematics or Statistics",
+        "experience":"Fresher to Experienced",
+        "interests":"Data Analysis, Predictive Modeling, Artificial Intelligence",
+        "description":"Analyze complex datasets, build predictive models and extract useful business insights.",
+        "similarity_score":0.0780907739,
+        "match_percentage":7.81
+    },
+    {
+        "job_role":"Data Analyst",
+        "required_skills":"Python, SQL, Excel, Power BI, Tableau, Statistics, Data Visualization",
+        "education":"BTech, BSc, BCom, BCA, MCA or related degree",
+        "experience":"Fresher to Experienced",
+        "interests":"Business Intelligence, Reporting, Data Analysis",
+        "description":"Collect, process and analyze data to support business decisions.",
+        "similarity_score":0.0678058457,
+        "match_percentage":6.78
+    },
+    {
+        "job_role":"Python Developer",
+        "required_skills":"Python, OOP, Django, Flask, SQL, REST API, Git",
+        "education":"BTech, BE, BCA, MCA or Computer Science",
+        "experience":"Fresher to Experienced",
+        "interests":"Software Development, Backend Development, Automation",
+        "description":"Develop Python applications, backend services and automation solutions.",
+        "similarity_score":0.0630129997,
+        "match_percentage":6.3
+    },
+    {
+        "job_role":"Java Developer",
+        "required_skills":"Java, OOP, Spring Boot, SQL, JDBC, Hibernate, Git",
+        "education":"BTech, BE, BCA, MCA or Computer Science",
+        "experience":"Fresher to Experienced",
+        "interests":"Software Engineering, Application Development",
+        "description":"Develop and maintain Java-based enterprise applications.",
+        "similarity_score":0.057393187,
+        "match_percentage":5.74
+    }
+]

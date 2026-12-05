@@ -1,0 +1,45 @@
+{
+    "required_skills": [
+        "c",
+        "machine learning",
+        "numpy",
+        "pandas",
+        "python",
+        "scikit-learn",
+        "statistics"
+    ],
+    "candidate_skills": [
+        "artificial intelligence",
+        "c",
+        "c++",
+        "css",
+        "docker",
+        "flask",
+        "git",
+        "github",
+        "html",
+        "java",
+        "javascript",
+        "node.js",
+        "numpy",
+        "pandas",
+        "postgresql",
+        "python",
+        "r",
+        "react",
+        "rest api",
+        "sql"
+    ],
+    "matched_skills": [
+        "c",
+        "numpy",
+        "pandas",
+        "python"
+    ],
+    "missing_skills": [
+        "machine learning",
+        "scikit-learn",
+        "statistics"
+    ],
+    "skill_match_percentage": 57.14
+}

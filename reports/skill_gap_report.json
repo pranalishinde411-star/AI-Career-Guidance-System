@@ -1,0 +1,45 @@
+{
+    "job_description": "JD001.txt",
+    "required_skills": [
+        "django",
+        "flask",
+        "git",
+        "python",
+        "rest api",
+        "sql"
+    ],
+    "candidate_skills": [
+        "artificial intelligence",
+        "c",
+        "c++",
+        "css",
+        "docker",
+        "flask",
+        "git",
+        "github",
+        "html",
+        "java",
+        "javascript",
+        "node.js",
+        "numpy",
+        "pandas",
+        "postgresql",
+        "python",
+        "r",
+        "react",
+        "rest api",
+        "sql"
+    ],
+    "matched_skills": [
+        "flask",
+        "git",
+        "python",
+        "rest api",
+        "sql"
+    ],
+    "missing_skills": [
+        "django"
+    ],
+    "skill_match_percentage": 83.33,
+    "text_similarity_percentage": 13.25
+}

@@ -1,0 +1,37 @@
+{
+    "required_skills": [
+        "django",
+        "flask",
+        "git",
+        "python",
+        "rest api",
+        "sql"
+    ],
+    "candidate_skills": [
+        "artificial intelligence",
+        "c",
+        "c++",
+        "css",
+        "data analysis",
+        "embedded systems",
+        "html",
+        "internet of things",
+        "machine learning",
+        "numpy",
+        "pandas",
+        "python",
+        "raspberry pi",
+        "sql"
+    ],
+    "matched_skills": [
+        "python",
+        "sql"
+    ],
+    "missing_skills": [
+        "django",
+        "flask",
+        "git",
+        "rest api"
+    ],
+    "skill_match_percentage": 33.33
+}

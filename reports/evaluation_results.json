@@ -1,0 +1,23 @@
+{
+    "skill_extraction": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+    },
+    "career_recommendation": {
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.4
+    },
+    "functional_tests": {
+        "src/pdf_parser.py": true,
+        "src/nlp_preprocessing.py": true,
+        "src/skill_extractor.py": true,
+        "src/career_recommender.py": true,
+        "src/job_matcher.py": true,
+        "src/genai_assistant.py": true,
+        "src/chatbot.py": true,
+        "data/career_roles.csv": true,
+        "data/candidate_profiles/candidate_profile.json": true
+    }
+}
