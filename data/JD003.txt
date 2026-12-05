@@ -1,0 +1,16 @@
+
+JOB TITLE: Machine Learning Intern
+
+COMPANY: Sample Organization C
+
+REQUIRED SKILLS:
+Python, Machine Learning, Scikit-learn, Pandas, NumPy, Statistics
+
+EDUCATION:
+BTech or BE in Computer Science or AI
+
+EXPERIENCE:
+Fresher
+
+JOB DESCRIPTION:
+Candidate should understand Python, machine learning algorithms, data preprocessing and model evaluation.

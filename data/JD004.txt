@@ -1,0 +1,16 @@
+
+JOB TITLE: Embedded Systems Intern
+
+COMPANY: Sample Organization D
+
+REQUIRED SKILLS:
+C, C++, Microcontrollers, Raspberry Pi, UART, SPI, I2C
+
+EDUCATION:
+BTech or BE in Electronics or Computer Engineering
+
+EXPERIENCE:
+Fresher
+
+JOB DESCRIPTION:
+Looking for an embedded systems candidate with programming and microcontroller knowledge.

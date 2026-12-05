@@ -1,0 +1,58 @@
+{
+    "personal_information": {
+        "name": "C++",
+        "email": [],
+        "phone": []
+    },
+    "education": [
+        "BTech Computer Engineering",
+        "Pandas, NumPy, HTML, CSS, Raspberry Pi",
+        "Based on Raspberry Pi.",
+        "Embedded Systems"
+    ],
+    "technical_skills": {
+        "Programming Languages": [
+            "python",
+            "c",
+            "c++",
+            "sql"
+        ],
+        "AI and Machine Learning": [
+            "machine learning",
+            "artificial intelligence"
+        ],
+        "Data Science": [
+            "pandas",
+            "numpy",
+            "data analysis"
+        ],
+        "Web Development": [
+            "html",
+            "css"
+        ],
+        "Embedded Systems": [
+            "raspberry pi",
+            "embedded systems",
+            "internet of things"
+        ]
+    },
+    "certifications": [
+        "Python Programming",
+        "AI Generalist Program"
+    ],
+    "projects": [
+        "Water Quality Detection and Alert System",
+        "Based on Raspberry Pi.",
+        "Machine Learning Based Data Analysis Project."
+    ],
+    "work_experience": [
+        "Fresher"
+    ],
+    "professional_interests": [
+        "artificial intelligence",
+        "machine learning",
+        "data science",
+        "embedded systems",
+        "internet of things"
+    ]
+}

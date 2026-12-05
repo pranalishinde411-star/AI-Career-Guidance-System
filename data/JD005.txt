@@ -1,0 +1,16 @@
+
+JOB TITLE: AI and NLP Intern
+
+COMPANY: Sample Organization E
+
+REQUIRED SKILLS:
+Python, NLP, NLTK, spaCy, Transformers, Deep Learning
+
+EDUCATION:
+BTech or BE in Computer Science or AI
+
+EXPERIENCE:
+Fresher
+
+JOB DESCRIPTION:
+Candidate should have basic knowledge of natural language processing, Python and deep learning.

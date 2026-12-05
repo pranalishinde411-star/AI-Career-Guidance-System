@@ -1,0 +1,16 @@
+
+JOB TITLE: Junior Data Analyst
+
+COMPANY: Sample Organization B
+
+REQUIRED SKILLS:
+Python, SQL, Excel, Power BI, Statistics, Pandas
+
+EDUCATION:
+BTech, BSc or BCA
+
+EXPERIENCE:
+0-1 years
+
+JOB DESCRIPTION:
+Candidate should have knowledge of data analysis, Python, SQL, Excel, Power BI and statistical concepts.

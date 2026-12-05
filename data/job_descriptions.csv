@@ -1,0 +1,6 @@
+job_id,job_title,company,required_skills,education,experience,description
+JD001,Junior Python Developer,Sample Organization A,"Python, OOP, Django, Flask, SQL, REST API, Git",BTech or BE in Computer Science,0-1 years,"Looking for a Python developer with knowledge of Python programming, OOP, Django, Flask, SQL and REST API development."
+JD002,Junior Data Analyst,Sample Organization B,"Python, SQL, Excel, Power BI, Statistics, Pandas","BTech, BSc or BCA",0-1 years,"Candidate should have knowledge of data analysis, Python, SQL, Excel, Power BI and statistical concepts."
+JD003,Machine Learning Intern,Sample Organization C,"Python, Machine Learning, Scikit-learn, Pandas, NumPy, Statistics",BTech or BE in Computer Science or AI,Fresher,"Candidate should understand Python, machine learning algorithms, data preprocessing and model evaluation."
+JD004,Embedded Systems Intern,Sample Organization D,"C, C++, Microcontrollers, Raspberry Pi, UART, SPI, I2C",BTech or BE in Electronics or Computer Engineering,Fresher,Looking for an embedded systems candidate with programming and microcontroller knowledge.
+JD005,AI and NLP Intern,Sample Organization E,"Python, NLP, NLTK, spaCy, Transformers, Deep Learning",BTech or BE in Computer Science or AI,Fresher,"Candidate should have basic knowledge of natural language processing, Python and deep learning."

@@ -1,0 +1,20 @@
+SAMPLE CANDIDATE
+EDUCATION
+BTech Computer Engineering
+TECHNICAL SKILLS
+Python, C, C++, SQL, Machine Learning,
+Pandas, NumPy, HTML, CSS, Raspberry Pi
+CERTIFICATIONS
+Python Programming
+AI Generalist Program
+PROJECTS
+Water Quality Detection and Alert System
+Based on Raspberry Pi.
+Machine Learning Based Data Analysis Project.
+INTERESTS
+Artificial Intelligence
+Embedded Systems
+Data Science
+Internet of Things
+EXPERIENCE
+Fresher
